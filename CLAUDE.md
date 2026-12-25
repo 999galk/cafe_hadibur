@@ -42,3 +42,6 @@ Website + digital punch card for Café Hadibur. Run/test/deploy commands: see RE
 - Hebrew UI: wrap "+N" in an LTR isolate (`ltr()` in `src/punch/api.js`, or `dir="ltr"`), or it renders as "N+".
 - Alert SMS templates must stay within one billed segment (134 chars); names are clipped and a unit test enforces it.
 - The privacy policy in `src/data/content.js` (`privacyPolicy`) is a draft pending legal review.
+- sms4free status `-2`: a custom sender name needs a purchased package (free tier: only the registered number).
+  `-6`: a sender number must first be verified by sending one message from https://www.sms4free.co.il/SendSMS.html.
+  As of 2026-12-25 production `SMS_SENDER` is the registered number; switch to a name after buying a package.

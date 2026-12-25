@@ -13,7 +13,7 @@ export default function PrintSign({ onClose }) {
       <article className="pc-sign">
         <img src={business.logo} alt={business.name} className="pc-sign__logo" />
         <h1 className="pc-sign__title">הכרטיסייה הדיגיטלית</h1>
-        <p className="pc-sign__sub">9 קפה, והעשירי עלינו ☕</p>
+        <p className="pc-sign__sub">קפה עשירי עלינו ☕</p>
         <QrCode value={cardUrl} label="QR לכרטיסייה הדיגיטלית" className="pc-sign__qr" />
         <ol className="pc-sign__steps">
           <li>סורקים במצלמה</li>

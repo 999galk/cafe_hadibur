@@ -42,9 +42,10 @@ other branches run `npx wrangler versions upload`. Configuration lives in `wrang
 One-time production setup for the punch card (in this order, before merging it to `main`):
 
 1. ~~`npx wrangler d1 create cafe-hadibur-punch`~~ done; its `database_id` is in `wrangler.jsonc`.
-2. `npm run db:migrate:remote`
-3. Secrets (`npx wrangler secret put <NAME>`): `SMS4FREE_KEY`, `SMS4FREE_USER`, `SMS4FREE_PASS`, `SMS_SENDER`,
+2. ~~`npm run db:migrate:remote`~~ done (2026-12-25).
+3. ~~Secrets~~ done (2026-12-25; `npx wrangler secret put <NAME>` to change one): `SMS4FREE_KEY`, `SMS4FREE_USER`, `SMS4FREE_PASS`, `SMS_SENDER`,
    `ALERT_PHONE`, `PIN_PEPPER`, `OTP_PEPPER` (peppers: `openssl rand -hex 32`; never change `PIN_PEPPER` afterwards).
-4. Create Itzik's owner account: `PIN_PEPPER=<the secret> python3 scripts/create_owner.py --name "איציק" --out owner.sql`
-   then `npx wrangler d1 execute cafe-hadibur-punch --remote --file owner.sql`.
+4. ~~Create Itzik's owner account~~ done (2026-12-25). The production `PIN_PEPPER` exists only as a Cloudflare secret,
+   so further staff accounts are added from `/staff` → "עובדים". (Recovery if every owner PIN is lost: set a new
+   `PIN_PEPPER` secret, which invalidates all PINs, and re-run `scripts/create_owner.py` with it.)
 5. Print the counter sign from `/staff` → "SMS ושלט", opened on the final domain.

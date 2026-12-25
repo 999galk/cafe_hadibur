@@ -33,7 +33,7 @@ function PhoneStep({ initialPhone, onSent }) {
   return (
     <form className="pc-panel" onSubmit={submit}>
       <h2 className="pc-h2">כניסה לכרטיסייה</h2>
-      <p className="pc-muted">9 קפה, והעשירי עלינו. נשלח קוד אימות ב-SMS.</p>
+      <p className="pc-muted">קפה עשירי עלינו. נשלח קוד אימות ב-SMS.</p>
       <label className="pc-label" htmlFor="phone">מספר נייד</label>
       <input id="phone" className="pc-input" type="tel" inputMode="tel" autoComplete="tel" placeholder="05X-XXXXXXX"
         value={phone} onChange={(e) => setPhone(e.target.value)} required dir="ltr" />
