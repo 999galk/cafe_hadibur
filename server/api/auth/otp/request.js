@@ -19,12 +19,16 @@ export async function onRequestPost({ request, env, data, waitUntil }) {
   if (denied) throw new HttpError(429, denied)
 
   const code = randomDigits(6)
-  await env.DB.prepare('INSERT INTO otp_codes (phone, code_hash, ip, expires_at, created_at) VALUES (?, ?, ?, ?, ?)')
+  const inserted = await env.DB.prepare('INSERT INTO otp_codes (phone, code_hash, ip, expires_at, created_at) VALUES (?, ?, ?, ?, ?)')
     .bind(phone, await hmacHex(env.OTP_PEPPER, `${phone}:${code}`), ip, now + OTP_TTL_MS, now)
     .run()
 
   const { ok } = await sendSms(env, { to: phone, msg: messages.otp(code), purpose: 'otp', requestId: data.requestId, waitUntil })
-  if (!ok) throw new HttpError(502, 'sms_failed')
+  if (!ok) {
+    // A failed send is not billed and should not use up the customer's per-hour quota.
+    await env.DB.prepare('DELETE FROM otp_codes WHERE id = ?').bind(inserted.meta.last_row_id).run()
+    throw new HttpError(502, 'sms_failed')
+  }
 
   if (Math.random() < 0.05) waitUntil(cleanup(env, now).catch(() => {}))
   return json({ ok: true })
