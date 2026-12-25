@@ -27,7 +27,7 @@ export default function Footer() {
             <span aria-hidden="true">·</span>
             <button className="footer__legal-link" onClick={() => open('terms')}>תנאי שימוש</button>
           </div>
-          <div>© {year} {business.name} · פרדס חנה-כרכור</div>
+          <div>© {year} {business.name} · בנימינה</div>
         </div>
       </div>
     </footer>

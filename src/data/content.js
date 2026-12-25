@@ -26,7 +26,7 @@ const LOGO = '/images/logo2.jpeg'
 export const business = {
   name: 'קפה הדיבור',
   logo: LOGO,
-  tagline: 'קפה שנולד מתוך אהבה — פרדס חנה',
+  tagline: 'קפה שנולד מתוך אהבה — בנימינה',
   address: 'השריג 2, בנימינה',
   phone: '052-3478542',
   whatsapp: 'https://wa.me/972523478542',
@@ -50,7 +50,7 @@ export const hours = [
 
 export const hero = {
   image: IMG.hero,
-  eyebrow: 'אורוות האמנים · פרדס חנה',
+  eyebrow: 'השריג 2 · בנימינה',
   title: 'הַדִּיבּוּר',
   subtitle: 'קפה טוב, מאפים בעבודת יד, ואנשים שנפגשים סביב השולחן.',
   ctaPrimary: { label: 'לתפריט', href: '#menu' },
