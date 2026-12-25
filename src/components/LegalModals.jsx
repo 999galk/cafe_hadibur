@@ -1,10 +1,10 @@
 import { createContext, useContext, useState } from 'react'
-import { a11yStatement, termsOfUse, business } from '../data/content.js'
+import { a11yStatement, termsOfUse, privacyPolicy, business } from '../data/content.js'
 
 const LegalContext = createContext(null)
 export const useLegal = () => useContext(LegalContext)
 
-const DOCS = { accessibility: a11yStatement, terms: termsOfUse }
+const DOCS = { accessibility: a11yStatement, terms: termsOfUse, privacy: privacyPolicy }
 
 export function LegalProvider({ children }) {
   const [doc, setDoc] = useState(null)

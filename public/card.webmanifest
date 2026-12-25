@@ -1,0 +1,12 @@
+{
+  "name": "הכרטיסייה של קפה הדיבור",
+  "short_name": "הדיבור",
+  "start_url": "/card",
+  "scope": "/card",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "he",
+  "background_color": "#fbf5ee",
+  "theme_color": "#fbf5ee",
+  "icons": [{ "src": "/images/logo2.jpeg", "sizes": "935x914", "type": "image/jpeg" }]
+}

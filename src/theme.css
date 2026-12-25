@@ -1,0 +1,20 @@
+/* ===== צבעי המותג (מהלוגו) ===== */
+:root {
+  --pink: #e88b9a;
+  --pink-soft: #f4c3cc;
+  --coffee: #34211a;
+  --coffee-mid: #6b4535;
+  --cream: #fbf5ee;
+  --cream-2: #f3e7d8;
+  --mustard: #e0a24e;
+  --text: #34211a;
+  --muted: #8a7266;
+  --white: #ffffff;
+
+  --font-head: 'Frank Ruhl Libre', Georgia, serif;
+  --font-body: 'Heebo', system-ui, sans-serif;
+
+  --maxw: 1120px;
+  --radius: 18px;
+  --shadow: 0 18px 40px -20px rgba(52, 33, 26, 0.35);
+}

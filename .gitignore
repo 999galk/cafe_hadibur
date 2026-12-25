@@ -13,3 +13,8 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# cloudflare / wrangler
+.dev.vars*
+.wrangler
+!.dev.vars.example
