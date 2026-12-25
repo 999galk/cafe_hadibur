@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "cafe-hadibur-punch",
-      // TODO: set after `npx wrangler d1 create cafe-hadibur-punch` (before merging to main).
+      "database_id": "fa137972-7159-49c2-96f7-a06cd4794410",
       "migrations_dir": "migrations"
     }
   ]

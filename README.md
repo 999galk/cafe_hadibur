@@ -41,7 +41,7 @@ other branches run `npx wrangler versions upload`. Configuration lives in `wrang
 
 One-time production setup for the punch card (in this order, before merging it to `main`):
 
-1. `npx wrangler d1 create cafe-hadibur-punch`, then put the returned `database_id` in `wrangler.jsonc`.
+1. ~~`npx wrangler d1 create cafe-hadibur-punch`~~ done; its `database_id` is in `wrangler.jsonc`.
 2. `npm run db:migrate:remote`
 3. Secrets (`npx wrangler secret put <NAME>`): `SMS4FREE_KEY`, `SMS4FREE_USER`, `SMS4FREE_PASS`, `SMS_SENDER`,
    `ALERT_PHONE`, `PIN_PEPPER`, `OTP_PEPPER` (peppers: `openssl rand -hex 32`; never change `PIN_PEPPER` afterwards).

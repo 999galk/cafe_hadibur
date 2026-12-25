@@ -17,8 +17,8 @@ Website + digital punch card for Café Hadibur. Run/test/deploy commands: see RE
 - `server/worker.js` (entry, origin check, error mapping) → `server/router.js` (route table) → `server/api/**` handlers.
   Shared rules for API + UI: `shared/card-rules.js`. UI: `src/punch/`.
 - D1 binding `DB`, database `cafe-hadibur-punch`, schema in `migrations/` (`npm run db:migrate:local|remote`).
-  `database_id` is not set yet; create the DB before merging (see README). Without an ID, `wrangler deploy` auto-provisions
-  a DB whose ID is not written back to the repo.
+  Created 2026-12-25 with location hint `eeur`. `wrangler d1 create` offers to add a binding to the config: decline,
+  it adds a duplicate entry with a different binding name (the code uses `DB`).
 - Secrets: Worker secrets in Cloudflare; locally `.dev.vars` (gitignored, template `.dev.vars.example`). Not `[vars]`.
   `SMS_DRY_RUN=1` locally. Changing `PIN_PEPPER` invalidates every staff PIN; changing `OTP_PEPPER` only pending codes.
 
