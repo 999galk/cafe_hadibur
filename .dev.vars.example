@@ -1,0 +1,13 @@
+# Copy to .dev.vars for local development (gitignored). Production values are Cloudflare Worker secrets (`wrangler secret put`).
+SMS_DRY_RUN="1"
+SMS4FREE_KEY=""
+SMS4FREE_USER=""
+SMS4FREE_PASS=""
+SMS_SENDER="CafeHadibur"
+ALERT_PHONE="0500000000"
+PIN_PEPPER="dev-pin-pepper-change-me"
+OTP_PEPPER="dev-otp-pepper-change-me"
+# Optional overrides
+# SMS_DAILY_CAP="100"
+# SMS_COST_ILS="0.04"
+# SMS_LOW_BALANCE="30"

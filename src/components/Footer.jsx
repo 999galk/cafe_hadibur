@@ -13,6 +13,7 @@ export default function Footer() {
         </div>
 
         <div className="footer__social">
+          <a href="/card">הכרטיסייה שלי</a>
           <a href={business.instagram} target="_blank" rel="noreferrer">אינסטגרם</a>
           <a href={business.facebook} target="_blank" rel="noreferrer">פייסבוק</a>
           {business.wazeUrl && <a href={business.wazeUrl} target="_blank" rel="noreferrer">Waze</a>}
@@ -26,6 +27,8 @@ export default function Footer() {
             <button className="footer__legal-link" onClick={() => open('accessibility')}>הצהרת נגישות</button>
             <span aria-hidden="true">·</span>
             <button className="footer__legal-link" onClick={() => open('terms')}>תנאי שימוש</button>
+            <span aria-hidden="true">·</span>
+            <button className="footer__legal-link" onClick={() => open('privacy')}>מדיניות פרטיות</button>
           </div>
           <div>© {year} {business.name} · בנימינה</div>
         </div>

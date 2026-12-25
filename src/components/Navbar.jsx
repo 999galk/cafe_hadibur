@@ -7,6 +7,7 @@ const LINKS = [
   { label: 'תפריט', href: '#menu' },
   { label: 'הסיפור', href: '#story' },
   { label: 'צור קשר', href: '#contact' },
+  { label: 'הכרטיסייה שלי', href: '/card' },
 ]
 
 export default function Navbar() {
