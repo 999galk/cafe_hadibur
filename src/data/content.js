@@ -26,14 +26,14 @@ const LOGO = '/images/logo2.jpeg'
 export const business = {
   name: 'קפה הדיבור',
   logo: LOGO,
-  tagline: 'קפה שנולד מתוך אהבה — פרדס חנה',
-  address: 'אורוות האמנים, פרדס חנה-כרכור',
+  tagline: 'קפה שנולד מתוך אהבה — בנימינה',
+  address: 'השריג 2, בנימינה',
   phone: '052-3478542',
   whatsapp: 'https://wa.me/972523478542',
   instagram: 'https://www.instagram.com/cafe_hadibur/',
   facebook: 'https://www.facebook.com/Cafehadibur',
-  mapsUrl: 'https://www.google.com/maps/search/?api=1&query=קפה+הדיבור+אורוות+האמנים+פרדס+חנה+כרכור',
-  wazeUrl: 'https://waze.com/ul?q=קפה%20הדיבור%20אורוות%20האמנים%20פרדס%20חנה%20כרכור&navigate=yes',
+  mapsUrl: 'https://maps.app.goo.gl/K62oZjkkfwxLzaVb9',
+  wazeUrl: 'https://waze.com/ul?ll=32.5176167,34.9401433&navigate=yes',
   // נושא נגישות מטופל דרך אותו טלפון (business.phone)
   accessibilityEmail: '',
 }
@@ -50,7 +50,7 @@ export const hours = [
 
 export const hero = {
   image: IMG.hero,
-  eyebrow: 'אורוות האמנים · פרדס חנה',
+  eyebrow: 'השריג 2 · בנימינה',
   title: 'הַדִּיבּוּר',
   subtitle: 'קפה טוב, מאפים בעבודת יד, ואנשים שנפגשים סביב השולחן.',
   ctaPrimary: { label: 'לתפריט', href: '#menu' },
